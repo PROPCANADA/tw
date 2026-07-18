@@ -15,11 +15,11 @@
 
 | Tableau de bord Principal | Paramètres Généraux |
 |:---:|:---:|
-| ![Tableau de Bord](./Doc/1.PNG) | ![Paramètres Généraux](./Doc/2.PNG) |
+| ![Tableau de Bord](./doc/1.PNG) | ![Paramètres Généraux](./doc/2.PNG) |
 
 | Menu Bot, Clip, et Chat | Options Avancées et Développement |
 |:---:|:---:|
-| ![Menu Bot, Clip, et Chat](./Doc/3.PNG) | ![Options Avancées et Développement](./Doc/4.PNG) |
+| ![Menu Bot, Clip, et Chat](./doc/3.PNG) | ![Options Avancées et Développement](./doc/4.PNG) |
 
 ---
 
