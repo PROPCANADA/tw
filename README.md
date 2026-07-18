@@ -15,7 +15,7 @@
 
 | Tableau de bord Principal | Options Avancées (Admin) |
 |:---:|:---:|
-| ![Tableau de Bord](./DOC/1.PNG) | ![Options Administrateur](./DOC/2.PNG) |
+| ![Tableau de Bord](./Doc/1.PNG) | ![Options Administrateur](./Doc/2.PNG) |
 
 ---
 
