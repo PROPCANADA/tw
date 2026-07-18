@@ -15,7 +15,7 @@
 
 | Tableau de bord Principal | Options Avancées (Admin) |
 |:---:|:---:|
-| ![Tableau de Bord](DOC/1.PNG) | ![Options Administrateur](DOC/2.PNG) |
+| ![Tableau de Bord](./DOC/1.PNG) | ![Options Administrateur](./DOC/2.PNG) |
 
 ---
 
@@ -38,7 +38,7 @@ Ce bot ne se contente pas d'ouvrir des pages. Il analyse, réfléchit et prioris
 
 ### 🤖 Actions Automatisées
 - **Auto-Lurk Infini** : Vous pouvez configurer le bot pour tourner en boucle (Mode Infini) ou faire des pauses entre les cycles (ex: pause de 12 heures).
-- **Mode Scavenger (Clips) ♻️** : Lorsqu'absolument aucun de vos streamers favoris n'est en ligne, le bot ne reste pas inactif : il fouille les VODs et visionne des clips pour passer le temps et maintenir une activité sur votre compte.
+- **Mode Scavenger (Clips) & Farming de Badges ♻️🌸** : Lorsqu'aucun de vos streamers n'est en ligne, le bot bascule sur les VODs et les Clips. Cette option a été spécifiquement créée pour **farmer les badges spéciaux Twitch (ex: le Badge Fleur)** qui exigent de visionner une chaîne 3 jours par semaine pendant 4 semaines consécutives. Vous pouvez simplement ajouter de nouveaux streamers à la liste de clips pour être dans les premiers à débloquer leurs futurs badges !
 - **Récupérateur de Points de Chaîne 🎁** : Le bot scanne régulièrement le DOM pour repérer et cliquer instantanément sur les coffres verts bonus.
 - **Salutations Intelligentes (Greeting) 💬** : Une fois par jour (réinitialisation à une heure fixe configurable), le bot peut dire Bonjour (ex: "Lurker du jour, bonjour !") quand il arrive sur un live. **Safe Check inclus** : Le bot vérifie que le chat n'est pas en "Follower-only" avec un délai supérieur à votre temps de follow pour éviter de planter ou de se faire ban.
 
